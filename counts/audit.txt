@@ -1,0 +1,10 @@
+Flagged correlations 5687003687404146816 nss_two_body_orbit_supp 2 [-1.6279119, -142.14618]
+Flagged correlations 1998672961158273024 nss_two_body_orbit 13 [-1.5909866, -1.2460225, -2.2905304]
+Flagged correlations 620486507845209088 nss_two_body_orbit 4 [-2.105206, 1.2400733, -131.6585]
+Flagged correlations 2812340741425955456 nss_two_body_orbit 19 [-1.1866688, -5.674841, 1.3505739]
+Gold, below 13 MJ, bit masks 1800 566 Counter({'262143': 1800})
+Multiplicity hosts, links 162 198 Counter({'1': 144, '2': 12, '3': 5, '15': 1})
+Resolved, optical, overlap, unclassified, extra 104 57 1 38 0
+Resolved 103 100 100 Counter({'DiverseJerk': 47, 'ResolvedPairLinear': 38, 'DiverseAcceleration': 8, 'ResolvedPairFixed': 5, 'ResolvedPairJerk': 2, 'ResolvedPairLinear|DiverseJerk': 1, 'ResolvedPairLinear|DiverseAcceleration': 1, 'DiverseJerk|ResolvedPairLinear': 1})
+Geometry 85 83 83 Counter({'DiverseJerk': 41, 'ResolvedPairLinear': 33, 'DiverseAcceleration': 4, 'ResolvedPairFixed': 3, 'ResolvedPairJerk': 2, 'ResolvedPairLinear|DiverseJerk': 1, 'ResolvedPairLinear|DiverseAcceleration': 1})
+Control rows, matched hosts, strict matched hosts 8003 3173 3147

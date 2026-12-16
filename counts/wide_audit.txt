@@ -1,0 +1,6 @@
+Strict parent and matched control 4163 1986
+Recovered, passing, inside primary geometry 37 3 1
+Hosts and self matches 1800 1603
+Wide rows, quality, plus parallax, plus motion 15999 925 188 168
+Primary wide pairs, wide hosts, combined hosts, combined components 41 40 123 123
+All wide pairs, wide hosts, combined hosts, combined components 168 163 263 263

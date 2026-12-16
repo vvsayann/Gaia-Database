@@ -1,0 +1,6 @@
+table_name,column_name
+gaiadr4.optical_pair,solution_id
+gaiadr4.optical_pair,separation
+gaiadr4.optical_pair,source_id_secondary
+gaiadr4.optical_pair,acceleration_flag
+gaiadr4.optical_pair,source_id

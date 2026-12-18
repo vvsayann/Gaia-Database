@@ -1,0 +1,21 @@
+Offset stars / primary annulus / quality / +parallax / +motion 17786 16287 678 16 1
+Optical controls / pass quality / +parallax / +motion 57 10 2 2
+No single-star parallax / no source 2 1
+Candidates 271 Counter({'pass': 253, 'quality,parallax_ok,pm_ok': 6, 'quality,pm_ok': 4, 'no_parallax': 2, 'parallax_ok': 2, 'parallax_ok,pm_ok': 2, 'no_source': 1, 'quality': 1})
+Kinematic pairs / hosts / channels 253 247 Counter({'wide': 168, 'resolved': 85})
+Mass < 1,2,3 / RUWE <=1.4 233 248 253 196
+Linear n, median / max discrepancy 39 0.05821084901868536 5.48569969543692
+Candidates 126 Counter({'pass': 113, 'quality,parallax_ok,pm_ok': 4, 'quality,pm_ok': 4, 'parallax_ok': 2, 'parallax_ok,pm_ok': 2, 'no_parallax': 1})
+Kinematic pairs / hosts / channels 113 111 Counter({'resolved': 72, 'wide': 41})
+Mass < 1,2,3 / RUWE <=1.4 104 112 113 86
+Linear n, median / max discrepancy 34 0.04195976993006466 0.5528039731457557
+Held-out synthetic match upper limits 0.001131565279044353 0.0004935757637210363 0.0004467185575310012 0.00020005521464837856
+Field radius degrees 50th nearest, min/median/max [14.69485853 18.63077472 22.90677922]
+Filtered by mass and RUWE 85
+Primary shortlist models Counter({'wide': 29, 'DiverseJerk': 23, 'ResolvedPairLinear': 20, 'DiverseAcceleration': 3, 'ResolvedPairFixed': 3, 'ResolvedPairJerk': 2, 'ResolvedPairLinear|DiverseAcceleration': 1})
+Field size 10 below 0.1%,1%,5% 23 80 108
+Field size 25 below 0.1%,1%,5% 49 99 111
+Field size 50 below 0.1%,1%,5% 72 108 113
+Field size 100 below 0.1%,1%,5% 82 111 113
+Shortlist pairs / hosts / host channels 81 81 Counter({'resolved': 52, 'wide': 29})
+Stable across background sizes 60 Counter({'resolved': 52, 'wide': 8})
